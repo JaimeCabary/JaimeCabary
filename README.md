@@ -154,3 +154,14 @@
 [`shazzyazuwike@gmail.com`](mailto:shazzyazuwike@gmail.com)  ·  [`shalomchidiazuwike.codes`](https://shalomchidiazuwike.codes/)  ·  [`github.com/JaimeCabary`](https://github.com/JaimeCabary)
 
 </div>
+
+
+## GitHub yadayada
+
+<p align="center">
+  <img src="https://readme-stats-fast.vercel.app/api?username=JaimeCabary&show_icons=true&theme=transparent" height="170"/>
+  <img src="https://readme-stats-fast.vercel.app/api/top-langs/?username=JaimeCabary&layout=compact&theme=transparent&langs_count=10&hide=html,css,Cython,PowerShell,Makefile,Fortran,Shell,Mermaid,Dockerfile,Meson,Batchfile,Procfile,Mako" height="170"/>
+  <img src="https://streak-stats.demolab.com/?user=JaimeCabary" height="170"/>
+</p>
+
+---
